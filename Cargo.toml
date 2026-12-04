@@ -1,0 +1,13 @@
+[package]
+name = "bytes-guru"
+version = "0.1.0"
+edition = "2024"
+description = "bytes-style byte size formatting and parsing for Rust - SI (1000) and IEC (1024) scales, KB/KBiB units with optional space, bit units (kbit/Mibit) and fractional precision control. Zero dependencies."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/StarcevAlexander/bytes-guru"
+homepage = "https://github.com/StarcevAlexander/bytes-guru"
+readme = "README.md"
+keywords = ["bytes", "format", "si", "iec", "filesize"]
+categories = ["parsing"]
+
+[dependencies]
